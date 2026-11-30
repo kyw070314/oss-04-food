@@ -81,3 +81,29 @@ footer {
   color: #555555;
   font-size: 0.9rem;
 }
+/* 본문 및 메뉴 카드·가격표 글자색 선명하게 지정 (접근성 명암 대비 확보) */
+body,
+main p,
+.menu-card p,
+.menu-table th,
+.menu-table td {
+  color: #333333;
+}
+
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.menu-table th {
+  background-color: #FFF3EF;
+  border-bottom: 2px solid #E85D3F;
+  padding: 10px;
+  text-align: left;
+}
+
+.menu-table td {
+  border-bottom: 1px solid #eeeeee;
+  padding: 10px;
+}
